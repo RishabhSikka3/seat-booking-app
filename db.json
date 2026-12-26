@@ -1,0 +1,198 @@
+{
+  "trips": [
+    {
+      "id": "blr-wfd-evening",
+      "origin": "Bengaluru",
+      "destination": "Whitefield",
+      "departure": "Today, 9:30 PM",
+      "arrival": "Today, 10:25 PM",
+      "duration": "55 min",
+      "coach": "Volvo 9400",
+      "fare": 540
+    },
+    {
+      "id": "blr-mys-night",
+      "origin": "Bengaluru",
+      "destination": "Mysuru",
+      "departure": "Today, 10:15 PM",
+      "arrival": "Tomorrow, 1:15 AM",
+      "duration": "3 hr",
+      "coach": "Volvo AC Sleeper",
+      "fare": 620
+    },
+    {
+      "id": "blr-che-morning",
+      "origin": "Bengaluru",
+      "destination": "Chennai",
+      "departure": "Tomorrow, 7:00 AM",
+      "arrival": "Tomorrow, 1:00 PM",
+      "duration": "6 hr",
+      "coach": "Scania Multi Axle",
+      "fare": 890
+    }
+  ],
+  "bookings": [
+    {
+      "id": "b-001",
+      "tripId": "blr-wfd-evening",
+      "seatNo": 3,
+      "userId": "seed-001",
+      "passengerName": "Aarav Sharma"
+    },
+    {
+      "id": "b-002",
+      "tripId": "blr-wfd-evening",
+      "seatNo": 7,
+      "userId": "seed-002",
+      "passengerName": "Mira Patel"
+    },
+    {
+      "id": "b-003",
+      "tripId": "blr-wfd-evening",
+      "seatNo": 8,
+      "userId": "seed-003",
+      "passengerName": "Kabir Nair"
+    },
+    {
+      "id": "b-004",
+      "tripId": "blr-wfd-evening",
+      "seatNo": 12,
+      "userId": "seed-004",
+      "passengerName": "Ananya Rao"
+    },
+    {
+      "id": "b-005",
+      "tripId": "blr-wfd-evening",
+      "seatNo": 15,
+      "userId": "seed-005",
+      "passengerName": "Ishaan Mehta"
+    },
+    {
+      "id": "b-006",
+      "tripId": "blr-wfd-evening",
+      "seatNo": 19,
+      "userId": "seed-006",
+      "passengerName": "Diya Iyer"
+    },
+    {
+      "id": "b-007",
+      "tripId": "blr-wfd-evening",
+      "seatNo": 22,
+      "userId": "seed-007",
+      "passengerName": "Rohan Das"
+    },
+    {
+      "id": "b-008",
+      "tripId": "blr-wfd-evening",
+      "seatNo": 26,
+      "userId": "seed-008",
+      "passengerName": "Tara Menon"
+    },
+    {
+      "id": "b-009",
+      "tripId": "blr-wfd-evening",
+      "seatNo": 30,
+      "userId": "seed-009",
+      "passengerName": "Arjun Kapoor"
+    },
+    {
+      "id": "b-010",
+      "tripId": "blr-wfd-evening",
+      "seatNo": 31,
+      "userId": "seed-010",
+      "passengerName": "Sana Khan"
+    },
+    {
+      "id": "b-011",
+      "tripId": "blr-wfd-evening",
+      "seatNo": 34,
+      "userId": "seed-011",
+      "passengerName": "Dev Malhotra"
+    },
+    {
+      "id": "b-012",
+      "tripId": "blr-mys-night",
+      "seatNo": 2,
+      "userId": "seed-012",
+      "passengerName": "Neha Joshi"
+    },
+    {
+      "id": "b-013",
+      "tripId": "blr-mys-night",
+      "seatNo": 6,
+      "userId": "seed-013",
+      "passengerName": "Vivaan Rao"
+    },
+    {
+      "id": "b-014",
+      "tripId": "blr-mys-night",
+      "seatNo": 11,
+      "userId": "seed-014",
+      "passengerName": "Ira Desai"
+    },
+    {
+      "id": "b-015",
+      "tripId": "blr-mys-night",
+      "seatNo": 16,
+      "userId": "seed-015",
+      "passengerName": "Aditya Bose"
+    },
+    {
+      "id": "b-016",
+      "tripId": "blr-mys-night",
+      "seatNo": 23,
+      "userId": "seed-016",
+      "passengerName": "Meera Reddy"
+    },
+    {
+      "id": "b-017",
+      "tripId": "blr-mys-night",
+      "seatNo": 29,
+      "userId": "seed-017",
+      "passengerName": "Reyansh Shah"
+    },
+    {
+      "id": "b-018",
+      "tripId": "blr-che-morning",
+      "seatNo": 4,
+      "userId": "seed-018",
+      "passengerName": "Aditi Kulkarni"
+    },
+    {
+      "id": "b-019",
+      "tripId": "blr-che-morning",
+      "seatNo": 10,
+      "userId": "seed-019",
+      "passengerName": "Krishna Pillai"
+    },
+    {
+      "id": "b-020",
+      "tripId": "blr-che-morning",
+      "seatNo": 18,
+      "userId": "seed-020",
+      "passengerName": "Myra Chawla"
+    },
+    {
+      "id": "b-021",
+      "tripId": "blr-che-morning",
+      "seatNo": 27,
+      "userId": "seed-021",
+      "passengerName": "Neil Fernandes"
+    },
+    {
+      "id": "4fa59c7c-b491-4470-a298-511ff1f2f621",
+      "tripId": "blr-che-morning",
+      "seatNo": 8,
+      "userId": "customer-1ee4ff09-fd5a-44d2-b076-ce8ab7f490e6",
+      "passengerName": "Rishabh"
+    },
+    {
+      "id": "35450a6d-916f-4adb-9572-bb2b9300c1f4",
+      "tripId": "blr-mys-night",
+      "seatNo": 1,
+      "userId": "customer-1ee4ff09-fd5a-44d2-b076-ce8ab7f490e6",
+      "passengerName": "Rishabh"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

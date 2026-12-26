@@ -1,0 +1,16 @@
+[
+  {
+    "id": "wayfare-admin",
+    "name": "Wayfare Admin",
+    "email": "admin@wayfare.test",
+    "role": "admin",
+    "password": "wayfare-admin"
+  },
+  {
+    "id": "seed-001",
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma@wayfare.test",
+    "role": "customer",
+    "password": "demo-password"
+  }
+]
